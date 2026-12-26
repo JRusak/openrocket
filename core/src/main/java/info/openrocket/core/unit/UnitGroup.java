@@ -111,7 +111,7 @@ public class UnitGroup {
 		UNITS_ENERGY = new UnitGroup();
 		UNITS_ENERGY.addUnit(new GeneralUnit(1, "J"));
 		UNITS_ENERGY.addUnit(new GeneralUnit(1.0e-7, "erg"));
-		UNITS_ENERGY.addUnit(new GeneralUnit(1.055, "BTU"));
+		UNITS_ENERGY.addUnit(new GeneralUnit(1055.05585262, "BTU"));
 		UNITS_ENERGY.addUnit(new GeneralUnit(4.184, "cal"));
 		UNITS_ENERGY.addUnit(new GeneralUnit(1.3558179483314, "ft" + DOT + "lbf"));
 
@@ -248,7 +248,7 @@ public class UnitGroup {
 
 		UNITS_DENSITY_BULK = new UnitGroup();
 		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1000, "g/cm" + CUBED));
-		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1000999, "kg/cm" + CUBED));
+		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1000000, "kg/cm" + CUBED));
 		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1000, "kg/dm" + CUBED));
 		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1, "kg/m" + CUBED));
 		UNITS_DENSITY_BULK.addUnit(new GeneralUnit(1729.99404, "oz/in" + CUBED));
@@ -337,7 +337,7 @@ public class UnitGroup {
 
 		UNITS_STROKE_WIDTH = new UnitGroup();
 		UNITS_STROKE_WIDTH.addUnit(new GeneralUnit(1, "mm"));
-		UNITS_STROKE_WIDTH.addUnit(new GeneralUnit(0.1, MICRO + "m"));
+		UNITS_STROKE_WIDTH.addUnit(new GeneralUnit(0.001, MICRO + "m"));
 		//UNITS_STROKE_WIDTH.addUnit(new GeneralUnit(25.4, "in"));
 		UNITS_STROKE_WIDTH.addUnit(new GeneralUnit(0.0254, "mil"));
 
