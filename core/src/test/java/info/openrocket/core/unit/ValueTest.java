@@ -48,4 +48,28 @@ public class ValueTest {
 
 	}
 
+	@Test
+	public void testStrokeWidthMicrometer() {
+		// Stroke widths are stored in millimeters: 1 mm = 1000 um
+		assertConversion(UnitGroup.UNITS_STROKE_WIDTH, "\u00B5m", 1000, 1);
+	}
+
+	@Test
+	public void testEnergyBtu() {
+		// 1 BTU heats 1 lb (453.59237 g) of water by 1 degree F (5/9 K), at 4.1868 J/(g K)
+		assertConversion(UnitGroup.UNITS_ENERGY, "BTU", 1, 4.1868 * 453.59237 * 5 / 9);
+	}
+
+	@Test
+	public void testBulkDensityKilogramPerCubicCentimeter() {
+		// 1 m^3 = 100^3 cm^3
+		assertConversion(UnitGroup.UNITS_DENSITY_BULK, "kg/cm\u00B3", 1, 100 * 100 * 100);
+	}
+
+	private static void assertConversion(UnitGroup group, String unitName, double unitValue, double baseValue) {
+		Unit unit = group.getUnit(unitName);
+		assertEquals(baseValue, unit.fromUnit(unitValue), 1e-8 * baseValue);
+		assertEquals(unitValue, unit.toUnit(baseValue), 1e-8 * unitValue);
+	}
+
 }
